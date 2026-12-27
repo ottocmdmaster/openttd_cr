@@ -1,0 +1,5 @@
+BETA
+0.1.0 (2025-10-20)
+Add first two objects, namely wooden and metal sheet halt shelters.
+0.1.1 (2025-10-20)
+Add roadsigns warning drivers of railway crossings. KNOWN ISSUE: Tiny sprites and gray colour making some of objects hard to see in menu.
