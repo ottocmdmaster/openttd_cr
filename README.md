@@ -18,9 +18,9 @@ Hotová mapa Česka pro **OpenTTD 16.0** se skutečnou polohou měst, dálnicemi
 | Soubor | Co v ní je | Začátek hry |
 |---|---|---|
 | `cesko.sav` | bez vozidel, všechno si koupíš sám | 1. 1. 2027 |
-| `cesko-linky.sav` | navíc 24 pražských tramvajových linek po 3 vozech | 19. 1. 2027 |
+| `cesko-linky.sav` | navíc 69 tramvajových linek v 7 městech, 250 vozů | 19. 2. 2027 |
 
-Vozy se jmenují `LINKA číslo/pořadí`, například `LINKA 9/1`. Trasy jsou z OpenStreetMap. Typy vozů odpovídají tomu, co na linkách jezdilo 28. 12. 2026. Každý vůz vyjíždí z vozovny, kde je jeho typ doma. Přiřazení k vozovně je ale odhad, DPP ho nezveřejňuje.
+Vozy se jmenují `LINKA_město číslo/pořadí`, například `LINKA_Praha 9/1`. Trasy jsou z OpenStreetMap. V Praze typy vozů odpovídají tomu, co na linkách jezdilo 28. 12. 2026. V ostatních městech vycházejí ze skutečných vozových parků, ale rozdělení na linky je odhad, stejně jako přiřazení linek k vozovnám. Typy, které hra nemá nebo jsou v ní moc drahé, zastupují příbuzné (39T a 40T → 52T, 13T → 14T).
 
 ## Instalace
 
