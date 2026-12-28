@@ -1,6 +1,6 @@
 # OpenTTD – mapa Česka
 
-Hotová mapa Česka pro **OpenTTD 16.0** se skutečnou polohou měst, dálnicemi, železnicí a tramvajovými sítěmi. Hra začíná 27. 12. 2026.
+Hotová mapa Česka pro **OpenTTD 16.0** se skutečnou polohou měst, dálnicemi, železnicí a tramvajovými sítěmi.
 
 ![Praha](obrazky/praha.png)
 
@@ -13,7 +13,14 @@ Hotová mapa Česka pro **OpenTTD 16.0** se skutečnou polohou měst, dálnicemi
 - **Mosty a památky**, například Karlův most, Negrelliho viadukt, Dvorecký most, Pražský hrad, Karlštejn nebo Ještěd.
 - **Průmysl**: pivovary, mlékárny, automobilky, autosalony a další.
 
-Vozidla na mapě nejsou, ta si koupíš sám.
+## Dvě verze mapy
+
+| Soubor | Co v ní je | Začátek hry |
+|---|---|---|
+| `cesko.sav` | bez vozidel, všechno si koupíš sám | 1. 1. 2027 |
+| `cesko-linky.sav` | navíc 24 pražských tramvajových linek po 3 vozech | 19. 1. 2027 |
+
+Vozy se jmenují `LINKA číslo/pořadí`, například `LINKA 9/1`. Trasy jsou z OpenStreetMap. Typy vozů odpovídají tomu, co na linkách jezdilo 28. 12. 2026. Každý vůz vyjíždí z vozovny, kde je jeho typ doma. Přiřazení k vozovně je ale odhad, DPP ho nezveřejňuje.
 
 ## Instalace
 
@@ -22,8 +29,8 @@ Vozidla na mapě nejsou, ta si koupíš sám.
 3. Nainstaluj mapu a pluginy:
    - **Mac:** pravým tlačítkem na `Nainstalovat.command` a **Otevřít**. Když to Mac nedovolí: Nastavení systému → Soukromí a zabezpečení → **Přesto otevřít**.
    - **Windows:** dvojklik na `Nainstalovat-Windows.bat`. Když se ukáže modré okno: **Další informace** → **Přesto spustit**.
-   - **Linux:** zkopíruj obsah `newgrf/` do `~/.local/share/openttd/newgrf/` a `mapa/cesko.sav` do `~/.local/share/openttd/save/`.
-4. Zapni OpenTTD, dej **Nahrát hru** a vyber **cesko**.
+   - **Linux:** zkopíruj obsah `newgrf/` do `~/.local/share/openttd/newgrf/` a obsah `mapa/` do `~/.local/share/openttd/save/`.
+4. Zapni OpenTTD, dej **Nahrát hru** a vyber **cesko** nebo **cesko-linky**.
 
 > Nestahuj jen zdrojový kód přes „Code → Download ZIP“. Chybí v něm CZTR Tram Set, který má 141 MB a GitHub tak velký soubor v repozitáři nedovolí. V `OpenTTD_CR.zip` je všechno.
 

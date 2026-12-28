@@ -12,7 +12,9 @@ if errorlevel 1 goto chyba
 if not exist "%CIL%\save" mkdir "%CIL%\save"
 copy /Y "%~dp0mapa\cesko.sav" "%CIL%\save\cesko.sav" >nul
 if errorlevel 1 goto chyba
-echo Hotovo! Zapni OpenTTD, dej Nahrat hru a vyber cesko.
+copy /Y "%~dp0mapa\cesko-linky.sav" "%CIL%\save\cesko-linky.sav" >nul
+if errorlevel 1 goto chyba
+echo Hotovo! Zapni OpenTTD, dej Nahrat hru a vyber cesko (bez vozidel) nebo cesko-linky (s prazskymi tramvajemi).
 pause
 exit /b 0
 :chyba
